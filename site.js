@@ -221,7 +221,7 @@
     setText(document.querySelector('[data-content="leadership.eyebrow"]'), l.eyebrow);
     setText(document.querySelector('[data-content="leadership.title"]'), l.title);
     setText(document.querySelector('[data-content="leadership.lead"]'), l.lead);
-    ['leader1', 'leader2', 'leader3', 'leader4', 'leader5'].forEach(function (key) {
+    ['leader1', 'leader2', 'leader3', 'leader4', 'leader5', 'leader6'].forEach(function (key) {
       var leader = l[key];
       var card = document.querySelector('[data-content="leadership.' + key + '"]');
       if (!card || !leader) return;

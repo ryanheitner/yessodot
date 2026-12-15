@@ -104,7 +104,7 @@
     },
     "leadership": {
       "type": "object",
-      "required": ["eyebrow", "title", "lead", "leader1", "leader2", "leader3", "leader4", "leader5"],
+      "required": ["eyebrow", "title", "lead", "leader1", "leader2", "leader3", "leader4", "leader5", "leader6"],
       "properties": {
         "eyebrow": { "type": "string", "maxLength": 50 },
         "title": { "type": "string", "maxLength": 120 },
@@ -113,7 +113,8 @@
         "leader2": { "$ref": "#/definitions/leader" },
         "leader3": { "$ref": "#/definitions/leader" },
         "leader4": { "$ref": "#/definitions/leader" },
-        "leader5": { "$ref": "#/definitions/leader" }
+        "leader5": { "$ref": "#/definitions/leader" },
+        "leader6": { "$ref": "#/definitions/leader" }
       }
     },
     "donate": {
