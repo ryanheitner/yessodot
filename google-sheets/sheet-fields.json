@@ -414,7 +414,7 @@
     {
       "key": "leadership.leader4.name",
       "label": "Team member 4 name",
-      "value": "Marissa Feinberg"
+      "value": "Jeffery Todd Adler"
     },
     {
       "key": "leadership.leader4.title",
@@ -424,12 +424,12 @@
     {
       "key": "leadership.leader4.bio",
       "label": "Team member 4 bio",
-      "value": "Marissa Feinberg is a strategic communications leader specializing in emerging therapies. She leads Yessodot's media strategy and program oversight, building awareness and support for veterans' access to ibogaine treatment."
+      "value": "Jeffery Todd Adler is a lawyer and healthcare entrepreneur who has raised philanthropic capital across the for-profit and nonprofit sectors. He leads Yessodot's capital strategy and global partnerships, helping secure funding to expand veterans' access to ibogaine treatment in the U.S. and Israel."
     },
     {
       "key": "leadership.leader4.photo",
       "label": "Team member 4 photo path",
-      "value": "assets/team-marissa.jpg"
+      "value": "assets/team-jeff.jpg"
     },
     {
       "key": "leadership.leader4.photoPosition",
@@ -439,7 +439,7 @@
     {
       "key": "leadership.leader5.name",
       "label": "Team member 5 name",
-      "value": "Yael Levy"
+      "value": "Marissa Feinberg"
     },
     {
       "key": "leadership.leader5.title",
@@ -449,16 +449,41 @@
     {
       "key": "leadership.leader5.bio",
       "label": "Team member 5 bio",
-      "value": "Yael Levy is an operations professional with a background in therapeutic practice. She manages Yessodot's administration, logistics, and participant coordination, creating a structured and supportive experience for veterans in the program."
+      "value": "Marissa Feinberg is a strategic communications leader specializing in emerging therapies. She leads Yessodot's media strategy and program oversight, building awareness and support for veterans' access to ibogaine treatment."
     },
     {
       "key": "leadership.leader5.photo",
       "label": "Team member 5 photo path",
-      "value": "assets/team-yael.jpg"
+      "value": "assets/team-marissa.jpg"
     },
     {
       "key": "leadership.leader5.photoPosition",
       "label": "Team member 5 photo crop position",
+      "value": "center center"
+    },
+    {
+      "key": "leadership.leader6.name",
+      "label": "Team member 6 name",
+      "value": "Yael Levy"
+    },
+    {
+      "key": "leadership.leader6.title",
+      "label": "Team member 6 role/title (optional)",
+      "value": ""
+    },
+    {
+      "key": "leadership.leader6.bio",
+      "label": "Team member 6 bio",
+      "value": "Yael Levy is an operations professional with a background in therapeutic practice. She manages Yessodot's administration, logistics, and participant coordination, creating a structured and supportive experience for veterans in the program."
+    },
+    {
+      "key": "leadership.leader6.photo",
+      "label": "Team member 6 photo path",
+      "value": "assets/team-yael.jpg"
+    },
+    {
+      "key": "leadership.leader6.photoPosition",
+      "label": "Team member 6 photo crop position",
       "value": "center center"
     }
   ],
